@@ -2,7 +2,7 @@
   
 # Hi there, I'm Philipa 👋
 
-### 👷 Process Engineer | 🎓 MEng Student, University of Calgary | 💻 Data Science & ML | ☁️ AWS Certified
+### 🎓 MEng Student, University of Calgary | 💻 Data Science & ML | ☁️ AWS Certified
 
 I'm a process engineer with **four years of experience** commissioning and operating live gas facilities in Ghana, including a 200 MMscf/d gas conditioning plant and a 420 km+ pipeline network.
 
@@ -19,7 +19,7 @@ I enjoy exploring new technologies, building innovative projects, and solving re
 ---
 
 
-- 🔭 I’m currently working on **More Aspen hysys simulation projects, Building AWS projects, and Credit Card Fraud Detection**
+- 🔭 I’m currently working on **More Data science and Analytics projects, Aspen hysys simulation projects, Building AWS projects, and Credit Card Fraud Detection**
 
 - 👯 I’m looking to collaborate on **Data Science, ML Projects and AWS**
 
@@ -28,7 +28,7 @@ I enjoy exploring new technologies, building innovative projects, and solving re
 ---
 
 ## 🧠 About Me  
-- 🎓 Petroleum & Process Engineer with a strong interest in **Machine Learning, Data Science, and Process Automation**  
+- 🎓 MEng Studdent with a strong interest in **Machine Learning, Data Science, and Process Automation**  
 - ⚙️ Currently exploring **Data Science**, **AWS**, and **web applications**  
 - 💡 Constantly learning to bridge the gap between **engineering systems** and **digital transformation**   
 
